@@ -1,0 +1,1 @@
+# Windows 原生 Win32 API 调度，主程序使用 Python 标准库 + pywin32/Pillow（如环境提示缺少可按需安装）
